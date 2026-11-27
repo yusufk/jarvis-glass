@@ -28,15 +28,32 @@ JarvisGlass floats over your live macOS desktop as an ultra-translucent optical 
 - macOS 15+ (full Liquid Glass features activate automatically on macOS 26 Tahoe)
 - Swift 6 / Xcode 26+
 
-## Quick Start
+## Installation
+
+### Option 1: Homebrew Cask (Recommended)
+
+Install the Universal (`arm64` + `x86_64`) `JarvisGlass.app` directly from this GitHub repository's Cask and Release:
 
 ```bash
-git clone <your-repo-url>
+brew tap yusufk/jarvis-glass https://github.com/yusufk/jarvis-glass
+brew install --cask jarvis-glass
+```
+
+### Option 2: GitHub Releases
+
+1. Download `JarvisGlass-v0.1.0-macos-universal.zip` from [GitHub Releases](https://github.com/yusufk/jarvis-glass/releases/latest).
+2. Unzip and drag `JarvisGlass.app` into `/Applications`.
+3. Since the release is ad-hoc signed, right-click → **Open** on first launch (or run `xattr -dr com.apple.quarantine /Applications/JarvisGlass.app`).
+
+### Option 3: Build from Source (Swift Package Manager)
+
+```bash
+git clone https://github.com/yusufk/jarvis-glass.git
 cd jarvis-glass
 swift run JarvisGlass
 ```
 
-Or open `Package.swift` directly in Xcode and press **⌘R**.
+Or open `Package.swift` directly in Xcode 26 and press **⌘R**.
 
 ### Menu Bar & Shortcuts
 
